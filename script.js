@@ -19,6 +19,11 @@
               "status" : "pending",
       
             })
+            fetch('http://localhost:3000/addstudents' ,{
+              method : 'POST',
+              headers : {'Content-Type' : 'application/json'},
+              body : JSON.stringify({studentname : student.value})    
+              })
 
             const status = document.createElement("button");
             status.textContent = "present";
