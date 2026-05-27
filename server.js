@@ -1,5 +1,7 @@
 const express = require('express')
 const app = express();
+const mongoose = requir('mongoose')
+mongoose.connect(mongodb+srv:khushidubeyofficial56_db_user:<rsJR6N9o0JgXkS2h>@cluster0.hchnpxm.mongodb.net/?appName=Cluster0)
 app.use(express.json()) ;
 const arr=[];
 
